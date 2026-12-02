@@ -1,0 +1,10 @@
+name: igem-3ptb-task1
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pymol-open-source=3.1.0
+  - openbabel=3.1.1
+  - numpy
+  - pillow
+
